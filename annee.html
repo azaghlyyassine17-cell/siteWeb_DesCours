@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yassine Azaghly" />
+    <meta
+      name="description"
+      content="Choisissez le semestre 1 ou 2 de votre année IAIL."
+    />
+    <title>Choisir un semestre | Etu_Diant</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="logo" href="index.html"
+          ><span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-cap" /></svg></span
+          >Etu_Diant</a
+        >
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
+        </button>
+        <nav id="menu" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#apropos">À propos</a></li>
+            <li><a href="index.html#ressources">Ressources</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenu">
+      <div class="wrap section">
+        <a class="back" href="index.html"
+          ><svg class="icon" aria-hidden="true"><use href="#i-back" /></svg
+          >Retour à l’accueil</a
+        >
+        <h1 id="titre">Choisir un semestre</h1>
+        <p id="message" class="empty" role="alert" hidden>
+          Cette année n’existe pas. Revenez à l’accueil pour en choisir une.
+        </p>
+        <div class="grid two" id="semestres">
+          <a class="card semester" data-semestre="1" href="cours.html"
+            ><span class="tile"
+              ><svg class="icon" aria-hidden="true"><use href="#i-book" /></svg
+            ></span>
+            <h2>Semestre 1</h2>
+            <p>Voir les cours, TP et TD</p></a
+          ><a class="card semester" data-semestre="2" href="cours.html"
+            ><span class="tile"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-bookmark" /></svg
+            ></span>
+            <h2>Semestre 2</h2>
+            <p>Voir les cours, TP et TD</p></a
+          >
+        </div>
+        <noscript
+          ><p>Activez JavaScript pour consulter les ressources.</p></noscript
+        >
+      </div>
+    </main>
+    <footer class="footer" id="contact">
+      <div class="wrap cols">
+        <div>
+          <p class="brand">Etu_Diant <small>EduShare</small></p>
+          <p>Créé pour les étudiants de la filière IAIL.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>
+            <a href="mailto:azaghly.yassine.17@gmail.com"
+              >azaghly.yassine.17@gmail.com</a
+            >
+          </p>
+          <p>Douar ghalil taghzoute n'ait atta, Tinghir</p>
+        </div>
+      </div>
+      <p class="wrap legal">© EduShare</p>
+    </footer>
+  </body>
+</html>

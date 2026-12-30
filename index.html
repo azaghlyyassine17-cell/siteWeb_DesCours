@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yassine Azaghly" />
+    <meta
+      name="description"
+      content="Ressources universitaires IAIL : cours, TP et TD classés par année et semestre."
+    />
+    <title>Etu_Diant | Cours, TP et TD pour la filière IAIL</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="logo" href="index.html"
+          ><span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-cap" /></svg></span
+          >Etu_Diant</a
+        >
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
+        </button>
+        <nav id="menu" class="navv" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#apropos">À propos</a></li>
+            <li><a href="index.html#ressources">Ressources</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenu">
+      <section class="hero">
+        <div class="wrap split">
+          <div>
+            <h1>Vos cours, TP et TD IAIL, au même endroit</h1>
+            <p>
+              Etu_Diant aide les étudiants en Intelligence Artificielle et
+              Informatique à partager et retrouver leurs ressources pour
+              préparer les examens.
+            </p>
+            <a class="btn light" href="#ressources">Découvrir les ressources</a>
+          </div>
+          <img
+            src="assets/images/hero.webp"
+            width="1100"
+            height="730"
+            alt="Ordinateur portable affichant du code"
+          />
+        </div>
+      </section>
+      <section class="wrap section" id="ressources">
+        <h2>Choisissez votre année</h2>
+        <ol class="grid path">
+          <li class="card year">
+            <span class="tile"
+              ><svg class="icon" aria-hidden="true"><use href="#i-seed" /></svg
+            ></span>
+            <h3>Première année</h3>
+            <p>IAIL, semestres 1 et 2</p>
+            <div class="row">
+              <a class="btn" href="annee.html?annee=1">Voir l’année 1</a>
+            </div>
+          </li>
+          <li class="card year">
+            <span class="tile"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-layers" /></svg
+            ></span>
+            <h3>Deuxième année</h3>
+            <p>IAIL, semestres 1 et 2</p>
+            <div class="row">
+              <a class="btn" href="annee.html?annee=2">Voir l’année 2</a>
+            </div>
+          </li>
+          <li class="card year">
+            <span class="tile"
+              ><svg class="icon" aria-hidden="true"><use href="#i-cap" /></svg
+            ></span>
+            <h3>Troisième année</h3>
+            <p>IAIL, semestres 1 et 2</p>
+            <div class="row">
+              <a class="btn" href="annee.html?annee=3">Voir l’année 3</a>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section class="band" id="apropos">
+        <div class="wrap section">
+          <h2>À propos de la plateforme</h2>
+          <ul class="grid plain">
+            <li>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-layers" />
+              </svg>
+              <h3>Classé par année</h3>
+              <p>Choisissez votre année, puis votre semestre.</p>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true">
+                <use href="#i-search" />
+              </svg>
+              <h3>Rapide à trouver</h3>
+              <p>Cherchez par mot-clé et filtrez par cours, TP ou TD.</p>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-open" /></svg>
+              <h3>Accès direct</h3>
+              <p>
+                Les documents s’ouvrent sur Google Drive, sans créer de compte
+                sur le site.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contact">
+      <div class="wrap cols">
+        <div>
+          <p class="brand">Etu_Diant <small>EduShare</small></p>
+          <p>Créé pour les étudiants de la filière IAIL.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>
+            <a href="mailto:yassineazaghly@gmail.com"
+              >yassineazaghly@gmail.com</a
+            >
+          </p>
+          <p>Douar ghalil taghzoute n'ait atta, Tinghir</p>
+        </div>
+      </div>
+      <p class="wrap legal">© EduShare</p>
+    </footer>
+  </body>
+</html>

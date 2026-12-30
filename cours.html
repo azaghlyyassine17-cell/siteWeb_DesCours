@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="Yassine Azaghly" />
+    <meta
+      name="description"
+      content="Cours, TP et TD de la filière IAIL avec recherche et filtres."
+    />
+    <title>Ressources | Etu_Diant</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <header class="header">
+      <div class="wrap bar">
+        <a class="logo" href="index.html"
+          ><span
+            ><svg class="icon" aria-hidden="true">
+              <use href="#i-cap" /></svg></span
+          >Etu_Diant</a
+        >
+        <button
+          class="menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Menu"
+        >
+          <svg class="icon" aria-hidden="true"><use href="#i-menu" /></svg>
+        </button>
+        <nav id="menu" aria-label="Navigation principale">
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html#apropos">À propos</a></li>
+            <li><a href="index.html#ressources">Ressources</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="contenu">
+      <div class="wrap section">
+        <a class="back" id="retour" href="index.html"
+          ><svg class="icon" aria-hidden="true"><use href="#i-back" /></svg
+          >Retour</a
+        >
+        <h1 id="titre">Ressources</h1>
+        <p id="message" class="empty" role="alert" hidden>
+          Année ou semestre invalide. Revenez à l’accueil pour choisir.
+        </p>
+        <div id="catalogue">
+          <div class="tools">
+            <label class="search"
+              ><svg class="icon" aria-hidden="true">
+                <use href="#i-search" /></svg
+              ><span class="sr">Rechercher une ressource</span
+              ><input
+                type="search"
+                id="searchInput"
+                placeholder="Rechercher : math, réseaux, SQL…"
+                autocomplete="off"
+            /></label>
+            <div class="filters" role="group" aria-label="Filtrer par type">
+              <button type="button" data-filter="all" aria-pressed="true">
+                Tout</button
+              ><button type="button" data-filter="cours" aria-pressed="false">
+                Cours</button
+              ><button type="button" data-filter="tp" aria-pressed="false">
+                TP</button
+              ><button type="button" data-filter="td" aria-pressed="false">
+                TD
+              </button>
+            </div>
+          </div>
+          <p id="compteur" class="count" role="status"></p>
+          <ul class="grid" id="fileGrid"></ul>
+          <div id="vide" class="empty" hidden>
+            <h2>Aucune ressource trouvée</h2>
+            <p>Essayez un autre mot ou un autre filtre.</p>
+            <button type="button" class="btn" id="reset">Tout afficher</button>
+          </div>
+        </div>
+        <noscript
+          ><p>Activez JavaScript pour consulter les ressources.</p></noscript
+        >
+      </div>
+    </main>
+    <footer class="footer" id="contact">
+      <div class="wrap cols">
+        <div>
+          <p class="brand">Etu_Diant <small>EduShare</small></p>
+          <p>Créé pour les étudiants de la filière IAIL.</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <p>
+            <a href="mailto:azaghly.yassine.17@gmail.com"
+              >azaghly.yassine.17@gmail.com</a
+            >
+          </p>
+          <p>Douar ghalil taghzoute n'ait atta, Tinghir</p>
+        </div>
+      </div>
+      <p class="wrap legal">© EduShare</p>
+    </footer>
+  </body>
+</html>
